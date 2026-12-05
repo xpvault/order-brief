@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Order Brief — XP Vault</title>
+    <meta
+      name="description"
+      content="Paste a retailer confirmation email and get a clean order card. A small XP Vault demo that uses Grok."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="mast">
+        <p class="mark">XP Vault</p>
+        <h1>Order Brief</h1>
+        <p class="lede">
+          Paste a retailer confirmation. The retailer, items, totals, and tracking come back as a card.
+        </p>
+      </header>
+
+      <main>
+        <section class="composer" aria-labelledby="paste-label">
+          <p id="key-banner" class="banner" hidden></p>
+
+          <div class="samples-head">
+            <h2>Try a sample</h2>
+            <p>Fictional emails. Nothing here is a real order.</p>
+          </div>
+          <div id="samples" class="samples" role="group" aria-label="Sample emails">
+            <p class="hint">Loading samples…</p>
+          </div>
+
+          <label id="paste-label" for="email">Confirmation email</label>
+          <textarea
+            id="email"
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="off"
+            placeholder="Paste a confirmation or shipping email…"
+          ></textarea>
+
+          <div class="actions">
+            <button id="extract" class="primary" type="button">Extract order</button>
+            <button id="clear" class="ghost" type="button">Clear</button>
+            <p class="hint shortcut">Ctrl or ⌘ Enter</p>
+          </div>
+          <p id="status" class="status" role="status"></p>
+        </section>
+
+        <section class="result" aria-label="Order card">
+          <article id="card" class="card" data-state="empty"></article>
+        </section>
+      </main>
+
+      <footer>
+        <span>XP Vault</span>
+        <span>The email is sent to Grok for this request and is not stored.</span>
+      </footer>
+    </div>
+    <noscript>
+      <p class="noscript">Order Brief needs JavaScript to load samples and read the email.</p>
+    </noscript>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+From: Kiln & Table <hello@kiln-and-table.example>
+To: Sample Customer <sample.customer@example.com>
+Subject: We received your order KT-1109
+Date: Fri, 9 Jan 2026 14:02:00 +0000
+
+Order confirmation
+
+Kiln & Table
+Order number: KT-1109
+Date: January 9, 2026
+Status: Processing
+
+1  Speckle Pour-Over                 $36.00
+2  Ochre Linen Napkin                $11.00 each    $22.00
+1  Beeswax Candle, Short             $8.00
+
+Subtotal                              $66.00
+Discount WELCOME10                    -$6.60
+Shipping                              $8.00
+Tax                                   $5.39
+Total                                 $72.79
+
+This order has not shipped. There is no tracking number yet.
+
+—
+Sample only. Fictional email written for the Order Brief demo. Not a real purchase.

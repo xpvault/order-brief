@@ -1,0 +1,30 @@
+From: Northline Supply <ship@northline-supply.example>
+To: Sample Customer <sample.customer@example.com>
+Subject: Your Northline Supply order NL-77821 has shipped
+Date: Tue, 18 Feb 2026 18:22:00 +0000
+
+Good news — your order has shipped.
+
+Retailer: Northline Supply
+Order: NL-77821
+Placed: February 11, 2026
+Status: In transit
+
+What we sent
+- Sand Trail Mug, 12 oz — qty 1 — $18.00
+- Wool Camp Socks, Heather, size M — qty 3 — $14.00 each — line $42.00
+- Field Bandana, Pine — qty 1 — $12.00
+
+Subtotal $72.00
+Shipping Complimentary
+Tax $5.76
+Order total $77.76
+
+Tracking
+Carrier: Parcel North
+Tracking number: 1ZSAMPLE0007782104
+Track your parcel: https://track.example/1ZSAMPLE0007782104
+Tracking status: In transit
+
+—
+Sample only. Fictional email written for the Order Brief demo. Not a real purchase.
