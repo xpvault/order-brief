@@ -1,0 +1,20 @@
+[
+  {
+    "id": "palette-games",
+    "label": "Palette Games",
+    "blurb": "Confirmed merch order",
+    "file": "palette-games.txt"
+  },
+  {
+    "id": "northline",
+    "label": "Northline Supply",
+    "blurb": "Shipped, with tracking",
+    "file": "northline.txt"
+  },
+  {
+    "id": "kiln-and-table",
+    "label": "Kiln & Table",
+    "blurb": "Processing, with a discount",
+    "file": "kiln-and-table.txt"
+  }
+]

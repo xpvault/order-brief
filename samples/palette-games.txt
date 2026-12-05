@@ -1,0 +1,43 @@
+From: Palette Games <orders@palette-games.example>
+To: Sample Customer <sample.customer@example.com>
+Subject: Order PG-20481 confirmed
+Date: Wed, 4 Mar 2026 15:04:00 +0000
+
+Hi Sample Customer,
+
+Thanks for shopping at Palette Games. Your order is confirmed.
+
+Order number: PG-20481
+Order date: March 4, 2026
+Status: Confirmed
+
+Items
+------
+2 × Moss Cub Plush, 8 in
+   $24.00 each
+   Line total $48.00
+
+1 × Ember Badge Pin
+   $9.50
+   Line total $9.50
+
+1 × Starter Tin — Coast Set
+   $21.50
+   Line total $21.50
+
+Subtotal: $79.00
+Shipping: $6.95 (Parcel North Ground)
+Tax: $6.88
+Total: $92.83
+
+Ship to:
+Sample Customer
+100 Example Street
+Sample City, EX 00000
+
+Payment: card ending 0000
+
+We will email a tracking number when this ships.
+
+—
+Sample only. Fictional email written for the Order Brief demo. Not a real purchase.
